@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <title>món quà bí mật</title>
+  <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+  <img id="gif" src="https://i.pinimg.com/originals/01/df/7f/01df7f2337097617c8e34c15802b077f.gif" alt="Cute GIF"/>
+  <h1 id="question">Em muốn mở món quà bí mật này không?</h1>
+
+  <div class="button-group">
+    <button id="yesBtn" class="btn btn-yes">Có</button>
+    <button id="noBtn" class="btn btn-no">Không</button>
+  </div>
+
+  <audio id="bg-music1">
+    <source src="./style/sound/No01.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="bg-music2">
+    <source src="./style/sound/Huh02.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="bg-music3">
+    <source src="./style/sound/Quack03.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="bg-music4">
+  </audio>
+
+
+  <!-- ===== Valentine Card (added) ===== -->
+  <section id="cardCoverLayer" class="card-layer" aria-hidden="true">
+    <div class="card-cover" id="cardCover" role="button" tabindex="0">
+      <img src="./assets/cover.png" alt="Bìa thiệp" class="card-cover__img" />
+      <div class="card-cover__hint">Cưng chạm vào đây nhá ✨</div>
+    </div>
+  </section>
+
+  <section id="cardInsideLayer" class="card-layer" aria-hidden="true">
+    <div class="card-inside">
+      <img src="./assets/inside.png" alt="Thiệp mở" class="card-inside__img" />
+
+      <div class="card-inside__overlay">
+        <div class="card-panel card-panel--left">
+          <div class="card-panel__box">
+            <span id="typingText"></span><span class="card-caret">|</span>
+          </div>
+          <div class="card-panel__actions">
+          </div>
+        </div>
+
+        <div class="card-panel card-panel--right">
+          <video class="card-video" id="cardVideo" controls preload="auto">
+            <source src="./assets/video.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="./style/script.js"></script>
+</body>
+</html>
